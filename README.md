@@ -13,7 +13,7 @@ The `Data` sheet holds 9,994 order lines with 22 columns: order and ship dates, 
 | Sheet | Purpose |
 |---|---|
 | `Dashboard` | The one-page dashboard, filtered with slicers |
-| `KPI`, `KPIYOY` | Headline figures (sales, profit, quantity) and year-over-year change |
+| `KPI` and the year-over-year KPI sheet | Headline figures (sales, profit, quantity) and year-over-year change |
 | `Combo Chart` | Sales and profit over time |
 | `Waterfall Chart` | How each part contributes to the total |
 | `Pie Chart` | Share by segment or category |
