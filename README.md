@@ -1,6 +1,6 @@
 # E-commerce Sales Dashboard in Excel
 
-An interactive sales dashboard built in Excel with PivotTables, PivotCharts and slicers, to analyse sales and profit by category, region and time.
+An interactive sales dashboard built in Excel with PivotTables, PivotCharts and slicers, to analyse sales and profit by category, region and time. I built it in April 2025 by following the tutorial "Dynamic Excel Dashboard from Start to End Development", to learn Excel dashboards.
 
 ![Dashboard](Screenshot%202025-05-24%20012650.png)
 
